@@ -85,8 +85,10 @@ const imagemSocial = absoluta(image);
     <meta name="twitter:image:alt" content={imageAlt} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-    <link rel="preload" href="/assets/fonts/NasalizationRg-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/assets/fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Fontes pré-carregadas só acima de 960 px: no celular o preload atrasava a primeira pintura.
+         Mesma regra no cabeçalho Link de public/vercel.json. -->
+    <link rel="preload" href="/assets/fonts/NasalizationRg-Regular.woff2" as="font" type="font/woff2" media="(min-width: 961px)" crossorigin />
+    <link rel="preload" href="/assets/fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" media="(min-width: 961px)" crossorigin />
     <!-- Medium: usada no menu, visível só acima de 960 px. -->
     <link rel="preload" href="/assets/fonts/Montserrat-Medium.woff2" as="font" type="font/woff2" media="(min-width: 961px)" crossorigin />
     <script is:inline>

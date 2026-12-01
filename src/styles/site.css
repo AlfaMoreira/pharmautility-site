@@ -13,6 +13,13 @@
 @font-face { font-family: "Montserrat"; src: url("/assets/fonts/Montserrat-Medium.woff2") format("woff2"), url("/assets/fonts/Montserrat-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Montserrat"; src: url("/assets/fonts/Montserrat-SemiBold.woff2") format("woff2"), url("/assets/fonts/Montserrat-SemiBold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Montserrat"; src: url("/assets/fonts/Montserrat-Bold.woff2") format("woff2"), url("/assets/fonts/Montserrat-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+/* Reservas locais com a largura e a altura das fontes oficiais: seguram o layout até elas chegarem (CLS). */
+@font-face { font-family: "Nasalization Reserva"; src: local("Arial"), local("Liberation Sans"), local("Roboto"); font-weight: 400; size-adjust: 118.81%; ascent-override: 77.77%; descent-override: 22.22%; line-gap-override: 0%; }
+@font-face { font-family: "Montserrat Reserva"; src: local("Arial"), local("Liberation Sans"), local("Roboto"); font-weight: 300; size-adjust: 110.1%; ascent-override: 87.92%; descent-override: 22.8%; line-gap-override: 0%; }
+@font-face { font-family: "Montserrat Reserva"; src: local("Arial"), local("Liberation Sans"), local("Roboto"); font-weight: 400; size-adjust: 111.84%; ascent-override: 86.56%; descent-override: 22.44%; line-gap-override: 0%; }
+@font-face { font-family: "Montserrat Reserva"; src: local("Arial"), local("Liberation Sans"), local("Roboto"); font-weight: 500; size-adjust: 112.71%; ascent-override: 85.88%; descent-override: 22.27%; line-gap-override: 0%; }
+@font-face { font-family: "Montserrat Reserva"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); font-weight: 600; size-adjust: 106.55%; ascent-override: 90.85%; descent-override: 23.56%; line-gap-override: 0%; }
+@font-face { font-family: "Montserrat Reserva"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); font-weight: 700; size-adjust: 107.77%; ascent-override: 89.82%; descent-override: 23.29%; line-gap-override: 0%; }
 
 /* ---------- Tokens ---------- */
 :root {
@@ -55,8 +62,8 @@
   --focus: 0 0 0 3px var(--pu-white), 0 0 0 6px var(--pu-copper-500);
 
   /* Tipografia */
-  --font-display: "Nasalization", "Montserrat", system-ui, sans-serif;
-  --font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Nasalization", "Nasalization Reserva", "Montserrat", system-ui, sans-serif;
+  --font-sans: "Montserrat", "Montserrat Reserva", system-ui, -apple-system, "Segoe UI", sans-serif;
   --fs-h1: clamp(2rem, 1.1rem + 3.2vw, 3.6rem);
   --fs-h2: clamp(1.9rem, 1.25rem + 2vw, 3.1rem);
   --fs-h3: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
